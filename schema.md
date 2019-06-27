@@ -43,7 +43,6 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| neighborhood | string    | not null, indexed              |
 | city         | string    | not null, indexed              |
 | lat          | float     | not null                       |
 | long         | float     | not null                       |
