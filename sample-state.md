@@ -19,8 +19,8 @@
     spots: {
       11: {
         id: 11,
-          title: "Grand and Cozy 1920's SF Studio",
-          description: "Come enjoy our large studio in San Francisco's charming and convenient Bernal Heights! You'll enjoy your own cozy and private lodging with a romantic gas fireplace, wood and stone floors and artistic decor. You will be close to world class views of San Francisco and it's beautiful bay. Bus lines are close by and and parking is very easy!",
+        title: "Grand and Cozy 1920's SF Studio",
+        description: "Come enjoy our large studio in San Francisco's charming and convenient Bernal Heights! You'll enjoy your own cozy and private lodging with a romantic gas fireplace, wood and stone floors and artistic decor. You will be close to world class views of San Francisco and it's beautiful bay. Bus lines are close by and and parking is very easy!",
         numGuests: 4,
         type: "Studio",
         beds: 2,
@@ -30,9 +30,9 @@
       },
       25: {
         id: 25,
-          title: "Garden Retreat steps from Haight St",
-          description: "One bedroom sanctuary with a beautiful garden view and cozy fireplace. Comes with it's own entrance just steps from bus lines, train, and all that Haight Street has to offer. Complete privacy with a separate bedroom, bathroom, and breakfast bar. There is a pull-out twin bed in the living room as well.",
-          numGuests: 3,
+        title: "Garden Retreat steps from Haight St",
+        description: "One bedroom sanctuary with a beautiful garden view and cozy fireplace. Comes with it's own entrance just steps from bus lines, train, and all that Haight Street has to offer. Complete privacy with a separate bedroom, bathroom, and breakfast bar. There is a pull-out twin bed in the living room as well.",
+        numGuests: 3,
         type: "Entire house",
         beds: 2,
         baths: 1,
@@ -41,13 +41,13 @@
       },
       37: {
         id: 37,
-          title: "Downtown SF Studio Apartment Near Civic Center",
-          description: "Explore the heart of San Francisco from this designer studio. Unwind in this boutique, open-concept space with carefully selected decor or gaze out across the city from the rooftop terrace with 360-degree views, a BBQ, and a seating area.",
-          numGuests: 3,
+        title: "Downtown SF Studio Apartment Near Civic Center",
+        description: "Explore the heart of San Francisco from this designer studio. Unwind in this boutique, open-concept space with carefully selected decor or gaze out across the city from the rooftop terrace with 360-degree views, a BBQ, and a seating area.",
+        numGuests: 3,
         type: "Studio",
-          beds: 1,
+        beds: 1,
         baths: 1,
-          price: 150,
+        price: 150,
         amenitiesIds: [2,3,4,6,7,8,9,14,16]
       }
     },
