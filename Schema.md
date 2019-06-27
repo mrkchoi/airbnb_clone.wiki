@@ -21,7 +21,7 @@
 | column name   | data type       | details                   |
 |---------------|-----------------|---------------------------|
 | id            | integer         | not null, primary key     |
-| title         | string          | not null, indexed, unique |
+| title         | string          | not null, unique          |
 | description   | text            | not null                  |
 | num_guests    | integer         | not null, indexed         |
 | type          | string          | not null, indexed         |
@@ -31,4 +31,43 @@
 | amenities_ids | array (integer) | not null                  |
 | created_at    | datetime        | not null                  |
 | updated_at    | datetime        | not null                  |
+
+* index on `title, unique: true`
+* index on `num_guests`
+* index on `type`
+* index on `beds`
+* index on `baths`
+* index on `price`
+
+### `location`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| neighborhood | string    | not null, indexed              |
+| city         | string    | not null, indexed              |
+| lat          | float     | not null                       |
+| long         | float     | not null                       |
+| spot_id      | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* index on `neighborhood`
+* index on `city`
+* index on `spot_id`
+
+### `bookings`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| start_date  | date      | not null, indexed              |
+| end_date    | date      | not null, indexed              |
+| listing_id  | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* index on `start_date`
+* index on `end_date`
+* index on `listing_id, foreign key`
+* index on `user_id, foreign key`
 
