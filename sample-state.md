@@ -30,7 +30,7 @@
       },
       25: {
         id: 25,
-        title: "Garden Retreat steps from Haight St",
+        title: "Garden Retreat steps from Midtown",
         description: "One bedroom sanctuary with a beautiful ...",
         numGuests: 3,
         type: "Entire house",
@@ -38,17 +38,6 @@
         baths: 1,
         price: 185,
         amenitiesIds: [1,2,3,4,5,8,13,17]
-      },
-      37: {
-        id: 37,
-        title: "Downtown SF Studio Apartment Near Civic Center",
-        description: "Explore the heart of San Francisco ...",
-        numGuests: 3,
-        type: "Studio",
-        beds: 1,
-        baths: 1,
-        price: 150,
-        amenitiesIds: [2,3,4,6,7,8,9,14,16]
       }
     },
     location: {
@@ -59,16 +48,9 @@
         long: -122.431297,
         spotId: 21
       },
-      11: {
-        id: 11,
-        city: ,
-        lat: 34.052235,
-        long: -118.243683,
-        spotId: 5
-      },
       21: {
         id: 21,
-        city: ,
+        city: "New York",
         lat: 40.758896,
         long: -73.985130,
         spotId: 16
@@ -88,14 +70,7 @@
         endDate: 2019-09-03,
         listingId: 16,
         userId: 8
-      },
-      18: {
-        id: 18,
-        startDate: 2019-10-13,
-        endDate: 2019-10-19,
-        listingId: 9,
-        userId: 45
-      },
+      }
     },
     reviews: {
       5: {
