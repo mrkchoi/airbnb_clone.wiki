@@ -50,7 +50,6 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-* index on `neighborhood`
 * index on `city`
 * index on `spot_id`
 * `spot_id` references `spots`
