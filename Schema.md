@@ -54,6 +54,8 @@
 * index on `neighborhood`
 * index on `city`
 * index on `spot_id`
+* `spot_id` references `spots`
+
 
 ### `bookings`
 | column name | data type | details                        |
@@ -70,4 +72,22 @@
 * index on `end_date`
 * index on `listing_id, foreign key`
 * index on `user_id, foreign key`
+* `listing_id` references `spots`
+* `user_id` references `users`
+
+
+### `reviews`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| spot_id     | integer   | not null, indexed, foreign key |
+| content     | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* index on `user_id, foreign key`
+* index on `spot_id, foreign key`
+* `user_id` references `users`
+* `spot_id` references `spots`
 
