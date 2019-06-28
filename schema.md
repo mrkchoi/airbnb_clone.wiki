@@ -86,7 +86,10 @@
 | updated_at  | datetime  | not null                       |
 
 * index on `spot_id`
+* index on `amenity_id`
 * `spot_id` references `spots`
+* `amenity_id` references `amenities`
+
 ### `bookings`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
