@@ -7,6 +7,7 @@
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
+| bio             | text      |                           |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
@@ -18,19 +19,19 @@
 
 ### `spots`
 
-| column name   | data type       | details                   |
-|---------------|-----------------|---------------------------|
-| id            | integer         | not null, primary key     |
-| title         | string          | not null, unique          |
-| description   | text            | not null                  |
-| num_guests    | integer         | not null, indexed         |
-| type          | string          | not null, indexed         |
-| beds          | integer         | not null, indexed         |
-| baths         | integer         | not null, indexed         |
-| price         | float           | not null, indexed         |
-| amenities_ids | array (integer) | not null                  |
-| created_at    | datetime        | not null                  |
-| updated_at    | datetime        | not null                  |
+| column name   | data type       | details                        |
+|---------------|-----------------|--------------------------------|
+| id            | integer         | not null, primary key          |
+| title         | string          | not null, unique               |
+| description   | text            | not null                       |
+| num_guests    | integer         | not null, indexed              |
+| type          | string          | not null, indexed              |
+| num_beds      | integer         | not null, indexed              |
+| num_baths     | integer         | not null, indexed              |
+| price         | float           | not null, indexed              |
+| host_ids      | integer         | not null, indexed, foreign key |
+| created_at    | datetime        | not null                       |
+| updated_at    | datetime        | not null                       |
 
 * index on `title, unique: true`
 * index on `num_guests`
@@ -38,6 +39,7 @@
 * index on `beds`
 * index on `baths`
 * index on `price`
+* index on `host_id`, foreign key
 
 ### `location`
 | column name  | data type | details                        |
@@ -54,7 +56,37 @@
 * index on `spot_id`
 * `spot_id` references `spots`
 
+### `photos`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| url          | string    | not null                       |
+| spot_id      | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
 
+* index on `spot_id`
+* `spot_id` references `spots`
+
+### `amenities`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, unique      |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+### `spots_amenities_joins`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| amenity_id  | integer   | not null, indexed, foreign key |
+| spot_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* index on `spot_id`
+* `spot_id` references `spots`
 ### `bookings`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -79,7 +111,8 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
-| spot_id     | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
+| rating      | integer   | not null                       |
 | content     | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
