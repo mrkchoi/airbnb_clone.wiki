@@ -1,4 +1,4 @@
-Welcome to the airbnb_clone wiki!
+## Welcome to the airbnb_clone wiki!
 
 [Live Page](http://www.kchoi.io)
 
