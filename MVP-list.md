@@ -1,4 +1,4 @@
-## MVP List
+# MVP List
 airbnb_clone, an AirBnB clone, is an online marketplace which lets people rent out their properties or spare rooms to guests.
 
 ### 1. Hosting on Heroku (7/2/2019)
