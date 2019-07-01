@@ -8,9 +8,9 @@ Feel free to check out the other pages in this wiki and thanks for looking!
 ### **[Live Page](http://www.kchoi.io)**
 
 **Wiki directory:**
-[Home](https://github.com/mrkchoi/airbnb_clone/wiki)
-[MVP List](https://github.com/mrkchoi/airbnb_clone/wiki/MVP-list)
-[Schema](https://github.com/mrkchoi/airbnb_clone/wiki/schema)
-[Sample State](https://github.com/mrkchoi/airbnb_clone/wiki/sample-state)
-[Frontend Routes](https://github.com/mrkchoi/airbnb_clone/wiki/frontend-routes)
-[Backend Routes](https://github.com/mrkchoi/airbnb_clone/wiki/backend-routes)
+* [Home](https://github.com/mrkchoi/airbnb_clone/wiki)
+* [MVP List](https://github.com/mrkchoi/airbnb_clone/wiki/MVP-list)
+* [Schema](https://github.com/mrkchoi/airbnb_clone/wiki/schema)
+* [Sample State](https://github.com/mrkchoi/airbnb_clone/wiki/sample-state)
+* [Frontend Routes](https://github.com/mrkchoi/airbnb_clone/wiki/frontend-routes)
+* [Backend Routes](https://github.com/mrkchoi/airbnb_clone/wiki/backend-routes)
