@@ -19,26 +19,21 @@
 
 ### `listings`
 
-| column name     | data type       | details                        |
-|-----------------|-----------------|--------------------------------|
-| `id`            | integer         | not null, primary key          |
-| `title`         | string          | not null, unique               |
-| `description`   | text            | not null                       |
-| `num_guests`    | integer         | not null, indexed              |
-| `type`          | string          | not null, indexed              |
-| `num_beds`      | integer         | not null, indexed              |
-| `num_baths`     | integer         | not null, indexed              |
-| `price`         | float           | not null, indexed              |
-| `host_id`       | integer         | not null, indexed, foreign key |
-| `created_at`    | datetime        | not null                       |
-| `updated_at`    | datetime        | not null                       |
+| column name      | data type       | details                        |
+|------------------|-----------------|--------------------------------|
+| `id`             | integer         | not null, primary key          |
+| `title`          | string          | not null, unique               |
+| `description`    | text            | not null                       |
+| `feature_img_url`| string          | not null                       |
+| `num_guests`     | integer         | not null                       |
+| `type`           | string          | not null                       |
+| `num_beds`       | integer         | not null                       |
+| `num_baths`      | integer         | not null                       |
+| `price`          | float           | not null                       |
+| `host_id`        | integer         | not null, indexed, foreign key |
+| `created_at`     | datetime        | not null                       |
+| `updated_at`     | datetime        | not null                       |
 
-* index on `title, unique: true`
-* index on `num_guests`
-* index on `type`
-* index on `beds`
-* index on `baths`
-* index on `price`
 * index on `host_id`, foreign key
 * `host_id` references `users`
 
@@ -97,6 +92,7 @@
 | `id`          | integer   | not null, primary key          |
 | `check_in`    | date      | not null, indexed              |
 | `check_out`   | date      | not null, indexed              |
+| `num_guests`  | integer   | not null                       |
 | `listing_id`  | integer   | not null, indexed, foreign key |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
@@ -117,12 +113,18 @@
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `listing_id`  | integer   | not null, indexed, foreign key |
 | `rating`      | integer   | not null                       |
+| `rating`      | integer   | not null                       |
+| `rating`      | integer   | not null                       |
+| `rating`      | integer   | not null                       |
+| `rating`      | integer   | not null                       |
+| `rating`      | integer   | not null                       |
 | `content`     | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
 * index on `user_id, foreign key`
 * index on `listing_id, foreign key`
+* index on `listing_id` and `user_id, unique`
 * `user_id` references `users`
 * `listing_id` references `listings`
 
