@@ -107,24 +107,24 @@
 
 
 ### `reviews`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `listing_id`  | integer   | not null, indexed, foreign key |
-| `rating`      | integer   | not null                       |
-| `rating`      | integer   | not null                       |
-| `rating`      | integer   | not null                       |
-| `rating`      | integer   | not null                       |
-| `rating`      | integer   | not null                       |
-| `rating`      | integer   | not null                       |
-| `content`     | text      | not null                       |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `user_id`      | integer   | not null, indexed, foreign key |
+| `listing_id`   | integer   | not null, indexed, foreign key |
+| `rating`       | integer   | not null                       |
+| `accuracy`     | integer   | not null                       |
+| `communication`| integer   | not null                       |
+| `cleanliness`  | integer   | not null                       |
+| `location`     | integer   | not null                       |
+| `check_in`     | integer   | not null                       |
+| `value`        | text      | not null                       |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
 * index on `user_id, foreign key`
 * index on `listing_id, foreign key`
-* index on `listing_id` and `user_id, unique`
+* index on `listing_id` and `user_id` (unique)
 * `user_id` references `users`
 * `listing_id` references `listings`
 
