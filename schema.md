@@ -17,7 +17,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-### `spots`
+### `listings`
 
 | column name     | data type       | details                        |
 |-----------------|-----------------|--------------------------------|
@@ -29,7 +29,7 @@
 | `num_beds`      | integer         | not null, indexed              |
 | `num_baths`     | integer         | not null, indexed              |
 | `price`         | float           | not null, indexed              |
-| `host_ids`      | integer         | not null, indexed, foreign key |
+| `host_id`      | integer         | not null, indexed, foreign key |
 | `created_at`    | datetime        | not null                       |
 | `updated_at`    | datetime        | not null                       |
 
@@ -48,25 +48,25 @@
 | `city`         | string    | not null, indexed              |
 | `lat`          | float     | not null                       |
 | `long`         | float     | not null                       |
-| `spot_id`      | integer   | not null, indexed, foreign key |
+| `listing_id`      | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
 * index on `city`
-* index on `spot_id`
-* `spot_id` references `spots`
+* index on `listing_id`
+* `listing_id` references `listings`
 
 ### `photos`
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `url`          | string    | not null                       |
-| `spot_id`      | integer   | not null, indexed, foreign key |
+| `listing_id`      | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
-* index on `spot_id`
-* `spot_id` references `spots`
+* index on `listing_id`
+* `listing_id` references `listings`
 
 ### `amenities`
 | column name   | data type | details               |
@@ -76,18 +76,18 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-### `spots_amenities_joins`
+### `listings_amenities_joins`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `amenity_id`  | integer   | not null, indexed, foreign key |
-| `spot_id`     | integer   | not null, indexed, foreign key |
+| `listing_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* index on `spot_id`
+* index on `listing_id`
 * index on `amenity_id`
-* `spot_id` references `spots`
+* `listing_id` references `listings`
 * `amenity_id` references `amenities`
 
 ### `bookings`
@@ -105,7 +105,7 @@
 * index on `end_date`
 * index on `listing_id, foreign key`
 * index on `user_id, foreign key`
-* `listing_id` references `spots`
+* `listing_id` references `listings`
 * `user_id` references `users`
 
 
@@ -114,14 +114,14 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
-| `user_id`     | integer   | not null, indexed, foreign key |
+| `listing_id`  | integer   | not null, indexed, foreign key |
 | `rating`      | integer   | not null                       |
 | `content`     | text      | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
 * index on `user_id, foreign key`
-* index on `spot_id, foreign key`
+* index on `listing_id, foreign key`
 * `user_id` references `users`
-* `spot_id` references `spots`
+* `listing_id` references `listings`
 
