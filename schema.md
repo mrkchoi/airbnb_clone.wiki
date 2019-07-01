@@ -29,7 +29,7 @@
 | `num_beds`      | integer         | not null, indexed              |
 | `num_baths`     | integer         | not null, indexed              |
 | `price`         | float           | not null, indexed              |
-| `host_id`      | integer         | not null, indexed, foreign key |
+| `host_id`       | integer         | not null, indexed, foreign key |
 | `created_at`    | datetime        | not null                       |
 | `updated_at`    | datetime        | not null                       |
 
@@ -40,6 +40,7 @@
 * index on `baths`
 * index on `price`
 * index on `host_id`, foreign key
+* `host_id` references `users`
 
 ### `location`
 | column name    | data type | details                        |
@@ -94,15 +95,15 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `start_date`  | date      | not null, indexed              |
-| `end_date`    | date      | not null, indexed              |
+| `check_in`    | date      | not null, indexed              |
+| `check_out`   | date      | not null, indexed              |
 | `listing_id`  | integer   | not null, indexed, foreign key |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* index on `start_date`
-* index on `end_date`
+* index on `check_in`
+* index on `check_out`
 * index on `listing_id, foreign key`
 * index on `user_id, foreign key`
 * `listing_id` references `listings`
