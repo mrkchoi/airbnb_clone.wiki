@@ -1,10 +1,10 @@
-## Welcome to the airbnb_clone wiki!
+# Welcome to the airbnb_clone wiki!
 
-### **[Live Page](http://www.kchoi.io)**
+## **[Live Page](http://www.kchoi.io)**
 
 I created an AirBnB clone with React, Redux, and a Rails backend. It allows users to sign up, set profile/cover images, find listings, book a stay, post reviews, and much more!
 
-This wiki contains design documentation (MVP list, DB schema, sample state, & frontend/backend routes.
+Related design documentation is contained within.
 Feel free to check out the other pages in this wiki and thanks for looking!
 
 **Wiki directory:**
