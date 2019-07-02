@@ -79,13 +79,14 @@
 | `id`           | integer   | not null, primary key          |
 | `user_id`      | integer   | not null, indexed, foreign key |
 | `listing_id`   | integer   | not null, indexed, foreign key |
+| `review`       | text    | not null                       |
 | `rating`       | integer   | not null                       |
 | `accuracy`     | integer   | not null                       |
 | `communication`| integer   | not null                       |
 | `cleanliness`  | integer   | not null                       |
 | `location`     | integer   | not null                       |
 | `check_in`     | integer   | not null                       |
-| `value`        | text      | not null                       |
+| `value`        | integer      | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
