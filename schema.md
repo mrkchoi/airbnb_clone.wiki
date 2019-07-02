@@ -8,6 +8,7 @@
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `bio`             | text      |                           |
+| `joined_date`             | date      |                           |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -29,8 +30,21 @@
 | `num_beds`       | integer         | not null                       |
 | `num_baths`      | integer         | not null                       |
 | `price`          | float           | not null                       |
+| `self_check_in`          | boolean           | not null                       |
+| `parking`          | boolean           | not null                       |
+| `kitchen`          | boolean           | not null                       |
+| `washer`          | boolean           | not null                       |
+| `dryer`          | boolean           | not null                       |
+| `dishwasher`          | boolean           | not null                       |
+| `wifi`          | boolean           | not null                       |
+| `tv`          | boolean           | not null                       |
+| `bathroom_essentials`          | boolean           | not null                       |
+| `bedroom_comforts`          | boolean           | not null                       |
+| `coffee_maker`          | boolean           | not null                       |
+| `hair_dryer`          | boolean           | not null                       |
 | `host_id`        | integer         | not null, indexed, foreign key |
-| `city`         | string    | not null, indexed              |
+| `location`         | string    | not null              |
+| `location_description`         | text    | not null              |
 | `lat`          | float     | not null                       |
 | `long`         | float     | not null                       |
 | `created_at`     | datetime        | not null                       |
