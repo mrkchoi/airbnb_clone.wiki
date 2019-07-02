@@ -2,10 +2,11 @@
 
 ## **[Live Page](http://www.kchoi.io)**
 
-I created an AirBnB clone with React, Redux, and a Rails backend. It allows users to sign up, set profile/cover images, find listings, book a stay, post reviews, and much more!
+AirBnB clone with React, Redux, and a Rails backend. Allows users to sign up, set profile/cover images, find listings, book a stay, post reviews, and much more!
 
 Related design documentation is contained within.
-Feel free to check out the other pages in this wiki and thanks for looking!
+Feel free to check out the other pages in this wiki.
+Thanks for looking!
 
 **Wiki directory:**
 * [Home](https://github.com/mrkchoi/airbnb_clone/wiki)
