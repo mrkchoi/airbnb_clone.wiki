@@ -42,11 +42,11 @@
 | `bedroom_comforts`          | boolean           | not null                       |
 | `coffee_maker`          | boolean           | not null                       |
 | `hair_dryer`          | boolean           | not null                       |
-| `host_id`        | integer         | not null, indexed, foreign key |
 | `location`         | string    | not null              |
 | `location_description`         | text    | not null              |
 | `lat`          | float     | not null                       |
 | `long`         | float     | not null                       |
+| `host_id`        | integer         | not null, indexed, foreign key |
 | `created_at`     | datetime        | not null                       |
 | `updated_at`     | datetime        | not null                       |
 
