@@ -24,67 +24,20 @@
 | `id`             | integer         | not null, primary key          |
 | `title`          | string          | not null, unique               |
 | `description`    | text            | not null                       |
-| `feature_img_url`| string          | not null                       |
 | `num_guests`     | integer         | not null                       |
 | `type`           | string          | not null                       |
 | `num_beds`       | integer         | not null                       |
 | `num_baths`      | integer         | not null                       |
 | `price`          | float           | not null                       |
 | `host_id`        | integer         | not null, indexed, foreign key |
+| `city`         | string    | not null, indexed              |
+| `lat`          | float     | not null                       |
+| `long`         | float     | not null                       |
 | `created_at`     | datetime        | not null                       |
 | `updated_at`     | datetime        | not null                       |
 
 * index on `host_id`, foreign key
 * `host_id` references `users`
-
-### `location`
-| column name    | data type | details                        |
-|----------------|-----------|--------------------------------|
-| `id`           | integer   | not null, primary key          |
-| `city`         | string    | not null, indexed              |
-| `lat`          | float     | not null                       |
-| `long`         | float     | not null                       |
-| `listing_id`      | integer   | not null, indexed, foreign key |
-| `created_at`   | datetime  | not null                       |
-| `updated_at`   | datetime  | not null                       |
-
-* index on `city`
-* index on `listing_id`
-* `listing_id` references `listings`
-
-### `photos`
-| column name    | data type | details                        |
-|----------------|-----------|--------------------------------|
-| `id`           | integer   | not null, primary key          |
-| `url`          | string    | not null                       |
-| `listing_id`      | integer   | not null, indexed, foreign key |
-| `created_at`   | datetime  | not null                       |
-| `updated_at`   | datetime  | not null                       |
-
-* index on `listing_id`
-* `listing_id` references `listings`
-
-### `amenities`
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `name`        | string    | not null, unique      |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
-
-### `listings_amenities_joins`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `amenity_id`  | integer   | not null, indexed, foreign key |
-| `listing_id`  | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-* index on `listing_id`
-* index on `amenity_id`
-* `listing_id` references `listings`
-* `amenity_id` references `amenities`
 
 ### `bookings`
 | column name   | data type | details                        |
