@@ -6,7 +6,7 @@ airbnb_clone, an AirBnB clone, is an online marketplace which lets people rent o
 ### 2. New account creation, login, and guest/demo login (7/4/2019, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't user certain features without logging in (request booking / writing reviews)
+* Users can't use certain features without logging in (request booking / writing reviews)
 * Signup / Login modal when attempting to book without logging in
 
 ### 3. Listings (7/6/2019, 2 days)
