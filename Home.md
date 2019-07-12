@@ -1,6 +1,6 @@
 # Welcome to the airbnb_clone wiki!
 
-## **[Live Page](https://aerbnb.herokuapp.com)**
+## **[Live Page](https://aerbnb.herokuapp.com){:target="_blank"}**
 
 AirBnB clone with React, Redux, and a Rails backend. Allows users to sign up, find listings, book a stay, post reviews, and much more!
 
